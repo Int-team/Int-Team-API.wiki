@@ -1,7 +1,7 @@
 ### Weight and liquid unit fields
 The module begins with some basic stuff that doesn't need spare chit-chat, so it will just be pasted in here with an additional comment or two
 ```cs
-public const float ton = 25f; //Based on thw 1000kg weight item
+public const float ton = 25f; //Based on the 1000kg weight item's mass
 
 /// <remarks>
 /// For reference, a rod weighs around 3 kilograms
