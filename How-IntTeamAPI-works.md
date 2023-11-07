@@ -31,6 +31,6 @@ Because it has a lot of different stuff, it is divided into **modules**, thus ma
   
   Limb Plus is a leightweight module that mostly adds 2 things: Limb regeneration methods and limb finding methods. With the latter you can get access to any specific limb even from CirculationBehaviour, which can be quite handy for specific use cases
 
-* SpawnableAsset Plus (Dependencies: IntAPI.cs)
+* SpawnableAsset Plus (Dependencies: IntAPI)
 
   My magnum opus of PPG modding. This module allows you to create fully functional (meaning that they can be copied and saved properly) item instances almost the same way as but also disconnected from the regular **ModAPI.Register()** method, meaning that they cannot be spawned in via the catalog, but instead, must be spawned with a method that is also provided in this module.
