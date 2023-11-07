@@ -1,5 +1,5 @@
 ## How it works and legacy versions
-This page is a portal to all documentation pages in here. These dedicated wiki pages will always be for the most recent version. There will be singular pages (not subidvided into different pages) containing legacy documentation as well, but they will be deleted after 3-6 months from when they were published.
+This page is a portal to all documentation pages in here. These dedicated wiki pages will always be for the most recent version. There will be singular pages (not subidvided into different pages) containing legacy documentation as well, but they will be deleted after 3 months from when they were published.
 
 Speaking of legacy, older versions of the API will not be publically available. The key word is 'publically.'
 
