@@ -24,7 +24,7 @@ public static float LitersToLiquidUnits(float num)
 }
 ```
 ### 'Math Plus'
-The following few dozen lines are an informal module 'Math Plus'. It won't be its own module because that would upset the perfect balance of the modules, but I still like to group this together
+The following few dozen lines of code are an informal module 'Math Plus'. It won't be its own module because that would upset the perfect balance of the modules, but I still like to group this together
 
 ### ChangeAlpha(this Color/Color32)
 A method that returns a new Color or Color 32 struct with the alpha (opacity) value adjusted as you needed. Contains 2 overloads
