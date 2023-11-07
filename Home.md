@@ -4,5 +4,5 @@ This wiki contains an extended description of how the API works, a short tutoria
 Check out these pages for the start:
 * [How IntTeamAPI works](https://github.com/Int-team/Int-Team-API/wiki/How-IntTeamAPI-works)
 * [How do I install and use IntTeamAPI?](https://github.com/Int-team/Int-Team-API/wiki/How-do-I-install-and-use-IntTeamAPI%3F)
-* Documentation
+* [Documentation](https://github.com/Int-team/Int-Team-API/wiki/Documentation)
 
