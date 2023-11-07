@@ -6,7 +6,7 @@ Speaking of legacy, older versions of the API will not be publically available. 
 I will be privately archiving all IntTeamAPI versions, and you can request access to such an archive entry, given you provide a valid reason for why I should do that. One of valid reasons would be "My mod works with the old API version and I do not want to update it, but I lost the files of the API so I need them for my mod." Remember that this should be rare and I won't be giving out old versions every day.
 
 ## Documentation Pages
-- Int API
+- IntAPI
 - Chemistry Plus 
 - Texture Plus
 - Creation Plus
